@@ -224,5 +224,9 @@ export default defineConfig((ctx) => {
        */
       extraScripts: [],
     },
+    bin: {
+      linuxAndroidStudio:
+        '/home/marti.vilas.7e7/Escriptori/DADES/MartiVilas/M14/android-studio/bin/studio.sh',
+    },
   }
 })
